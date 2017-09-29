@@ -1,0 +1,23 @@
+How to install the project
+==========================
+
+Clone the project
+-----------------
+http = git clone https://github.com/73VW/SimpleTroc.git
+ssh  = git clone git@github.com:73VW/SimpleTroc.git
+
+Installs the project dependencies from the composer.lock
+--------------------------------------------------------
+composer install 
+
+Installs the project dependencies from the package.json
+--------------------------------------------------------
+npm install --save-dev cross-env
+
+Check the run dev & run watch method
+--------------------------------------------------------
+npm run dev
+npm run watch
+
+
+
