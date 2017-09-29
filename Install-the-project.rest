@@ -41,6 +41,7 @@ Configure the **.env** file
 
 Check the run dev & run watch method
 --------------------------------------------------------
+- npm install cross-env --no-bin-links
 - npm run dev
 - npm run watch
 
