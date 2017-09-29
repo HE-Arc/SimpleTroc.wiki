@@ -35,7 +35,7 @@ Configure the **.env** file
    - DB_PASSWORD=...
 
 - Make a migration
-   - php artisan:migrate
+   - php artisan migrate
 
 
 
