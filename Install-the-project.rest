@@ -12,6 +12,7 @@ Configure the **.env** file
 - Set the application key
    - php artisan key:generate
 - Configure your database
+
   DB_DATABASE=simpletroc
   DB_USERNAME=homestead
   DB_PASSWORD=yourpass
