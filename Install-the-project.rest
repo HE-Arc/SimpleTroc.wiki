@@ -6,6 +6,17 @@ Clone the project
 - http = git clone https://github.com/73VW/SimpleTroc.git
 - ssh  = git clone git@github.com:73VW/SimpleTroc.git
 
+
+Installs the project dependencies from the **composer.lock**
+------------------------------------------------------------
+- composer install 
+
+
+Installs the project dependencies from the **package.json**
+-----------------------------------------------------------
+- npm install --save-dev cross-env
+
+
 Configure the **.env** file
 ---------------------------
 - Copy and rename the .env.example to .env
@@ -20,13 +31,7 @@ Configure the **.env** file
 - Make a migration
    - php artisan:migrate
 
-Installs the project dependencies from the **composer.lock**
-------------------------------------------------------------
-- composer install 
 
-Installs the project dependencies from the **package.json**
------------------------------------------------------------
-- npm install --save-dev cross-env
 
 Check the run dev & run watch method
 --------------------------------------------------------
