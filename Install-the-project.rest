@@ -6,16 +6,15 @@ Clone the project
 - http = git clone https://github.com/73VW/SimpleTroc.git
 - ssh  = git clone git@github.com:73VW/SimpleTroc.git
 
-Configure the **.env** file
+Configure the *.env* file
 ---------------------------
 - Copy and rename the .env.example to .env
 - Set the application key
    - php artisan key:generate
 - Configure your database
-
-  DB_DATABASE=simpletroc
-  DB_USERNAME=homestead
-  DB_PASSWORD=yourpass
+  - DB_DATABASE=simpletroc
+  - DB_USERNAME=homestead
+  - DB_PASSWORD=yourpass
 
 - Make a migration
   - php artisan:migrate
