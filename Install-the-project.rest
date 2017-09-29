@@ -10,9 +10,14 @@ Configure the **.env** file
 ---------------------------
 - Copy and rename the .env.example to .env
 - Set the application key
-   - run the command php artisan key:generate
+   - php artisan key:generate
+- Configure your database
+  DB_DATABASE=simpletroc
+  DB_USERNAME=homestead
+  DB_PASSWORD=yourpass
 
-
+- Make a migration
+  - php artisan:migrate
 
 Installs the project dependencies from the **composer.lock**
 ------------------------------------------------------------
