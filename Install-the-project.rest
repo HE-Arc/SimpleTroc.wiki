@@ -13,9 +13,9 @@ Configure the **.env** file
    - php artisan key:generate
 
 - Configure your database
-  - DB_DATABASE=simpletroc
-  - DB_USERNAME=homestead
-  - DB_PASSWORD=yourpass
+   - DB_DATABASE=simpletroc
+   - DB_USERNAME=...
+   - DB_PASSWORD=...
 
 - Make a migration
   - php artisan:migrate
