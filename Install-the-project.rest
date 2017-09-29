@@ -14,8 +14,8 @@ Installs the project dependencies from the **composer.json**
 
 Installs the project dependencies from the **package.json**
 -----------------------------------------------------------
-Windows
-_______
+Windows (or Vagrant on Windows)
+_______________________________
 - npm install --save-dev cross-env --no-bin-links
 
 Other
