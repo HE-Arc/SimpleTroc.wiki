@@ -11,6 +11,7 @@ Configure the **.env** file
 - Copy and rename the .env.example to .env
 - Set the application key
    - php artisan key:generate
+
 - Configure your database
   - DB_DATABASE=simpletroc
   - DB_USERNAME=homestead
