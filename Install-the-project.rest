@@ -8,16 +8,16 @@ Clone the project
 
 Installs the project dependencies from the composer.lock
 --------------------------------------------------------
-composer install 
+- composer install 
 
 Installs the project dependencies from the package.json
 --------------------------------------------------------
-npm install --save-dev cross-env
+- npm install --save-dev cross-env
 
 Check the run dev & run watch method
 --------------------------------------------------------
-npm run dev
-npm run watch
+- npm run dev
+- npm run watch
 
 
 
