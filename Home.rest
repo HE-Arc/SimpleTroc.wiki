@@ -1,6 +1,10 @@
 Welcome to the SimpleTroc wiki!
 ===============================
 
-Install process
+`Install process`_
 ---------------
-https://github.com/73VW/SimpleTroc/wiki/Install-the-project
+
+
+.. Bibliographie
+
+.. _Install process: https://github.com/73VW/SimpleTroc/wiki/Install-the-project
